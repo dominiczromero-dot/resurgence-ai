@@ -1,68 +1,68 @@
 # Resurgence AI: daily report
-Research completed: **Thursday, December 3, 2026 at 7:49 AM** · 146 long-form videos from the last 7 days · 183 channels · 1260 API quota units
+Research completed: **Friday, December 4, 2026 at 1:27 PM** · 146 long-form videos from the last 7 days · 175 channels · 1261 API quota units
 
 > Views, dates, titles and links are VERIFIED (YouTube Data API). Multiples, heat and momentum are CALCULATED from that data. Ideas, titles, thumbnails and scores are PREDICTIONS.
 
 ## 1. What's trending in Warzone Resurgence today?
-- **Season / update news**: Rising (1.46×), 11 uploads in 48h from 9 channels, 9 breakout(s), heat 6.36× vs last snapshot
-- **Movement**: Steady (1.01×), 7 uploads in 48h from 5 channels, 7 breakout(s), heat 0.79× vs last snapshot
-- **Sniper / one-shot**: Rising (1.69×), 5 uploads in 48h from 5 channels, 4 breakout(s), heat 1.25× vs last snapshot
-- **SMG meta**: Steady (1.11×), 8 uploads in 48h from 8 channels, 4 breakout(s), heat 1.3× vs last snapshot
-- **Ranked**: Rising (1.61×), 2 uploads in 48h from 2 channels, 2 breakout(s), heat 0.45× vs last snapshot
+- **Season / update news**: Rising (1.64×), 11 uploads in 48h from 9 channels, 8 breakout(s), heat 1.03× vs last snapshot
+- **Movement**: Cooling (0.4×), 5 uploads in 48h from 5 channels, 6 breakout(s), heat 0.65× vs last snapshot
+- **SMG meta**: Rising (1.35×), 5 uploads in 48h from 4 channels, 4 breakout(s), heat 1.02× vs last snapshot
+- **Sniper / one-shot**: Rising (1.26×), 2 uploads in 48h from 2 channels, 1 breakout(s), heat 0.59× vs last snapshot
+- **Ranked**: Quiet (0.6×), 0 uploads in 48h from 0 channels, 1 breakout(s), heat 0.8× vs last snapshot
 
 ## 2. What weapons are gaining popularity?
-- **X-58 NYX**: 6 videos / 6 channels this week, 70K views, Rising (1.74×)
-- **JAK-12**: 1 videos / 1 channels this week, 5.6K views, Rising (5.37×)
-- **HAN-86**: 1 videos / 1 channels this week, 5.3K views, Rising (2.9×)
-- **KAR98K**: 5 videos / 5 channels this week, 58K views, Steady (1.03×)
-- **KILO-2**: 1 videos / 1 channels this week, 4.9K views, Rising (1.83×)
+- **M16**: 3 videos / 3 channels this week, 40K views, Rising (3.63×)
+- **PPSh**: 4 videos / 4 channels this week, 14K views, Rising (2.38×)
+- **X-58 NYX**: 3 videos / 3 channels this week, 68K views, Rising (2.15×)
+- **KAR98K**: 4 videos / 4 channels this week, 34K views, Rising (1.75×)
+- **HAN-86**: 1 videos / 1 channels this week, 9.8K views, Rising (2.32×)
+- Meta shift: **Striga → PPSh** ([Goodbye STRIGA, Hello NEW PPSH Meta on Rebirth Island 👑 (131 Kills)](https://www.youtube.com/watch?v=YzuyszysWQs))
 - Meta shift: **VEL-46 → MOVEMENT SMG** ([Goodbye VEL-46, Hello NEW MOVEMENT SMG on Rebirth Island 👑](https://www.youtube.com/watch?v=07Vdr8CYQEM))
-- Meta shift: **Striga → AXION SMG** ([Goodbye STRIGA, Hello AXION SMG Meta on Warzone 👑 (143 Kills)](https://www.youtube.com/watch?v=Uy9_Bd9r9B4))
 
 ## 3. Which creators are getting the most attention?
-- **Skytrz**: 4 uploads, 524K views this week, median 108.3× their norm, best 237.1×
-- **Scriptehh**: 1 uploads, 2.0K views this week, median 23.9× their norm, best 23.9×
-- **devv**: 1 uploads, 9.2K views this week, median 6.8× their norm, best 6.8×
-- **Saint** (tracked): 3 uploads, 161K views this week, median 4.7× their norm, best 6.5×
-- **sazkor**: 1 uploads, 54K views this week, median 4.7× their norm, best 4.7×
+- **Skytrz**: 4 uploads, 516K views this week, median 77.2× their norm, best 236.3×
+- **KdubzMoments**: 1 uploads, 24K views this week, median 8.8× their norm, best 8.8×
+- **devv**: 1 uploads, 14K views this week, median 7.8× their norm, best 7.8×
+- **Rafiki**: 2 uploads, 22K views this week, median 5.8× their norm, best 6.1×
+- **BearPig**: 3 uploads, 15K views this week, median 5.4× their norm, best 5.8×
 
 ## 4. What videos are unexpectedly blowing up?
-- [#1 Rebirth Player in the WORLD! 45+ Elims PER GAME 12KD](https://www.youtube.com/watch?v=E6lV9V8WiDY) by Skytrz: 87K views in 10h = **237.14×** its channel's age-adjusted norm (3.8K typical)
-- [#1 Rebirth Player in the WORLD! 45+ Elims PER GAME 12KD](https://www.youtube.com/watch?v=gLWJ4XS6ggA) by Skytrz: 158K views in 34h = **139.83×** its channel's age-adjusted norm (3.8K typical)
-- [#1 Rebirth Player in the WORLD! 45+ Elims PER GAME 12KD](https://www.youtube.com/watch?v=BqMFEvvojbY) by Skytrz: 133K views in 2d = **76.86×** its channel's age-adjusted norm (3.8K typical)
-- [#1 Rebirth Player in the WORLD! 45+ Elims PER GAME 12KD](https://www.youtube.com/watch?v=nHw0XoQurIw) by Skytrz: 147K views in 7d = **48.27×** its channel's age-adjusted norm (3.8K typical)
-- [#1 Warzone Pro Player Using Meta Loadouts on Rebirth Island & Zodiac](https://www.youtube.com/watch?v=CDebyX6vbJc) by Scriptehh: 2.0K views in 4h = **23.94×** its channel's age-adjusted norm (1.7K typical) · low confidence
-- [Best Axion Loadout in MW4 Warzone | Season 1 Reloaded META](https://www.youtube.com/watch?v=6nUlBk6MLBM) by Ryda: 9.1K views in 7h = **19.78×** its channel's age-adjusted norm (6.5K typical)
+- [#1 Rebirth Player in the WORLD! 45+ Elims PER GAME 12KD](https://www.youtube.com/watch?v=RXWwrXfVOVM) by Skytrz: 140K views in 16h = **236.33×** its channel's age-adjusted norm (3.8K typical)
+- [#1 Rebirth Player in the WORLD! 45+ Elims PER GAME 12KD](https://www.youtube.com/watch?v=gLWJ4XS6ggA) by Skytrz: 158K views in 3d = **86.44×** its channel's age-adjusted norm (3.8K typical)
+- [#1 Rebirth Player in the WORLD! 45+ Elims PER GAME 12KD](https://www.youtube.com/watch?v=E6lV9V8WiDY) by Skytrz: 86K views in 40h = **67.87×** its channel's age-adjusted norm (3.8K typical)
+- [#1 Rebirth Player in the WORLD! 45+ Elims PER GAME 12KD](https://www.youtube.com/watch?v=BqMFEvvojbY) by Skytrz: 133K views in 4d = **58.63×** its channel's age-adjusted norm (3.8K typical)
+- [REBIRTH ISLAND SOLO VS QUADS! #1 PLAYER ON MY STREET](https://www.youtube.com/watch?v=TTlj1m2XcBQ) by Galaxywz: 49K views in 6h = **21.24×** its channel's age-adjusted norm (36K typical)
+- [the TOP 5 *BROKEN* META Loadouts in MW4 Warzone After the NEW UPDATE! (Warzone META Loadouts)](https://www.youtube.com/watch?v=uf9OVLgEWzw) by MrMarvelTV: 31K views in 47h = **9.24×** its channel's age-adjusted norm (8.6K typical)
 
 ## 5. The three best videos to record today
-### #1 Ranked Resurgence game with your #1 ranked loadout
-Opportunity **76/100** · Upload today · competition Low · momentum Rising · data confidence Good
+### #1 High-kill Rebirth Island game with the M16 meta: show the build first, then the kills
+Opportunity **82/100** · Upload today · competition Medium · momentum Rising · data confidence Moderate
 
-7 long-form upload(s) on this in 7 days, 2 in the last 48h from 2 channel(s). Strongest: “#1 Warzone Ranked Player RETURNS ! | @adriann” by adrian: 7.6K views in 42h, 3.6× that channel's age-adjusted norm. Momentum: rising (1.61×). 2 breakout(s) came from channels under 150K subs, so it isn't just big-creator reach.
+3 long-form upload(s) on this in 7 days, 3 in the last 48h from 3 channel(s). Strongest: “the M16 is BACK and its META on Rebirth Island 👑” by devised: 26K views in 27h, 7.0× that channel's age-adjusted norm. Momentum: rising (3.63×). 1 breakout(s) came from channels under 150K subs, so it isn't just big-creator reach.
 
-Supporting videos: [#1 Warzone Ranked Player RETURNS ! | @adriann](https://www.youtube.com/watch?v=m_wkhAgQKU4) · [#1 Warzone Ranked Player RETURNS !| @adriann](https://www.youtube.com/watch?v=t3n5h-46rVI) · [#1 Warzone Ranked Player RETURNS !| @adriann](https://www.youtube.com/watch?v=3uj0N27NY7I) · [Ranked Sweats Get Taken To School By a Folding Gun](https://www.youtube.com/watch?v=QEXMgAys8i0) · [#1 Warzone Ranked Player RETURNS !| @adriann](https://www.youtube.com/watch?v=M-5UTCGNltQ)
+Supporting videos: [the M16 is BACK and its META on Rebirth Island 👑](https://www.youtube.com/watch?v=H0MIfphGklw) · [*NEW* M16 APEX on Rebirth Island - Is It Meta!? (MW4 Warzone)](https://www.youtube.com/watch?v=0G0PVb-gpgE) · [the ORIGINAL M16 META is BACK in MW4 Warzone! (Best Warzone Meta Loadout)](https://www.youtube.com/watch?v=tAxebWVSxTg)
 
-### #2 Fastest-killing SMG setup (X-58 NYX) in a long-form Rebirth Island game
-Opportunity **67/100** · Upload today · competition Medium · momentum Rising · data confidence Moderate
+### #2 High-kill Rebirth Island game with the X-58 NYX meta: show the build first, then the kills
+Opportunity **76/100** · Upload today · competition Low · momentum Rising · data confidence Moderate
 
-3 long-form upload(s) on this in 7 days, 3 in the last 48h from 3 channel(s). Strongest: “Season 1 Reloaded NEW X58 NYX Is Warzone’s Best SMG” by Nexzou: 7.6K views in 13h, 4.2× that channel's age-adjusted norm. Momentum: rising (2.04×). 1 breakout(s) came from channels under 150K subs, so it isn't just big-creator reach.
+3 long-form upload(s) on this in 7 days, 1 in the last 48h from 1 channel(s). Strongest: “Season 1 Reloaded NEW X58 NYX Is Warzone’s Best SMG” by Nexzou: 19K views in 42h, 4.4× that channel's age-adjusted norm. Momentum: rising (2.15×). 1 breakout(s) came from channels under 150K subs, so it isn't just big-creator reach.
 
-Supporting videos: [Season 1 Reloaded NEW X58 NYX Is Warzone’s Best SMG](https://www.youtube.com/watch?v=qBsn8BjPDAo) · [the X-58 NYX is the #1 MnK SMG in Warzone..](https://www.youtube.com/watch?v=pP8rfc3XeJ0) · [*NEW* Nobody is Talking About This BROKEN SMG! (X-58 Nyx)](https://www.youtube.com/watch?v=Th6Xn2htTpw)
+Supporting videos: [Season 1 Reloaded NEW X58 NYX Is Warzone’s Best SMG](https://www.youtube.com/watch?v=qBsn8BjPDAo) · [the NEW #1 X-58 NYX LOADOUT to USE in MW4 WARZONE!](https://www.youtube.com/watch?v=eL2c9CCOJtU) · [the X-58 NYX is the #1 MnK SMG in Warzone..](https://www.youtube.com/watch?v=pP8rfc3XeJ0)
 
-### #3 Fast-movement Rebirth Island game: the techniques, then a full high-kill game using them
-Opportunity **65/100** · Upload today · competition Medium · momentum Steady · data confidence Good
+### #3 High-kill Rebirth Island game with the PPSh meta: show the build first, then the kills
+Opportunity **75/100** · Upload today · competition Medium · momentum Rising · data confidence Moderate
 
-22 long-form upload(s) on this in 7 days, 7 in the last 48h from 5 channel(s). Strongest: “MOVEMENT DEMONS RAGEBAITING WARZONE STREAMERS ...” by ZYVO+: 13K views in 4d, 23.9× that channel's age-adjusted norm. Momentum: steady (1.01×). 7 breakout(s) came from channels under 150K subs, so it isn't just big-creator reach.
+4 long-form upload(s) on this in 7 days, 4 in the last 48h from 4 channel(s). Strongest: “new #1 META LOADOUT in WARZONE SEASON 1 RELOADED! 👑 (AXION & PPSH 41)” by HAYDZ: 8.8K views in 30h, 5.5× that channel's age-adjusted norm. Momentum: rising (2.38×). 1 breakout(s) came from channels under 150K subs, so it isn't just big-creator reach.
 
-Supporting videos: [MOVEMENT DEMONS RAGEBAITING WARZONE STREAMERS ...](https://www.youtube.com/watch?v=L5n4rnCPVrE) · [Type MW4 Warzone Rebirth Island Resurgence Camo Grind Meta Weapons Movement Loadouts #marzzfrommarzz](https://www.youtube.com/watch?v=4a6t_ny8AEo) · [The *Best* SMG Movement Class on MW4 Warzone](https://www.youtube.com/watch?v=V__3vYOtSQQ) · [The *NEW* ARP Movement Meta on MW4 Warzone 👑](https://www.youtube.com/watch?v=dfUkK9xoyyI) · [MW4 VALUABLE TIPS MASTER YOUR MOVEMENT FOREVER! (Ultimate Guide)](https://www.youtube.com/watch?v=nFnMpZVgJd4)
+Supporting videos: [new #1 META LOADOUT in WARZONE SEASON 1 RELOADED! 👑 (AXION & PPSH 41)](https://www.youtube.com/watch?v=GzZjmPaXNgg) · [The BUFFED PPSH SMG Meta on Rebirth Island 👑](https://www.youtube.com/watch?v=1i_BHdHqz6k) · [The *NEW* Ankle Breaking PPSH-41 Meta On MW4 Warzone 👑](https://www.youtube.com/watch?v=pTvy7__DZU0) · [Goodbye STRIGA, Hello NEW PPSH Meta on Rebirth Island 👑 (131 Kills)](https://www.youtube.com/watch?v=YzuyszysWQs)
 
 ## 6. Title and thumbnail to use
-- Title: **The #1 RANKED Loadout for Rebirth Island Right Now 👑** (title score 71/100; replace XX with your real kill count)
-- Alternates: How I Climb RANKED on Rebirth Island (Full Loadout)
-- Thumbnail: Your ranked badge large on the left, the your main weapon on the right, "#1 RANKED" text.
+- Title: **XX Kills w/ the M16 Meta on Rebirth Island 👑** (title score 100/100; replace XX with your real kill count)
+- Alternates: The NEW #1 M16 Meta on Rebirth Island / This M16 Is Actually BROKEN on Rebirth Island
+- Thumbnail: The M16 large and angled across a dark Rebirth backdrop, big yellow "XX KILLS" with black stroke, crown icon top corner.
 
 ## 7. What to avoid
-- **VEL-46**: being replaced: “Goodbye VEL-46” titles this week
 - **Striga**: being replaced: “Goodbye Striga” titles this week
+- **VEL-46**: being replaced: “Goodbye VEL-46” titles this week
 
 _YouTube does not expose other creators' impressions, CTR or retention, so none of those are used._
