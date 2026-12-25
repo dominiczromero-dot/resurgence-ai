@@ -1,63 +1,63 @@
 # Resurgence AI: daily report
-Research completed: **Thursday, December 24, 2026 at 11:29 AM** · 104 long-form videos from the last 7 days · 158 channels · 1262 API quota units
+Research completed: **Friday, December 25, 2026 at 11:16 AM** · 93 long-form videos from the last 7 days · 157 channels · 1260 API quota units
 
 > Views, dates, titles and links are VERIFIED (YouTube Data API). Multiples, heat and momentum are CALCULATED from that data. Ideas, titles, thumbnails and scores are PREDICTIONS.
 
 ## 1. What's trending in Warzone Resurgence today?
-- **Movement**: Rising (1.79×), 4 uploads in 48h from 4 channels, 2 breakout(s), heat 0.85× vs last snapshot
-- **Season / update news**: Rising (1.86×), 3 uploads in 48h from 3 channels, 2 breakout(s), heat 1.42× vs last snapshot
-- **Settings & sensitivity**: Cooling (0.19×), 2 uploads in 48h from 2 channels, 1 breakout(s), heat 1.34× vs last snapshot
-- **SMG meta**: Quiet (0.6×), 0 uploads in 48h from 0 channels, 2 breakout(s), heat 0.69× vs last snapshot
-- **Ranked**: Rising (4.37×), 1 uploads in 48h from 1 channels, 1 breakout(s), heat 2.15× vs last snapshot
+- **Movement**: Rising (2.74×), 2 uploads in 48h from 1 channels, 2 breakout(s), heat 0.86× vs last snapshot
+- **Season / update news**: Rising (2.67×), 1 uploads in 48h from 1 channels, 2 breakout(s), heat 1.27× vs last snapshot
+- **SMG meta**: Cooling (0.71×), 1 uploads in 48h from 1 channels, 2 breakout(s), heat 0.96× vs last snapshot
+- **Settings & sensitivity**: Rising (2.06×), 1 uploads in 48h from 1 channels, 2 breakout(s), heat 0.88× vs last snapshot
+- **Ranked**: Rising (1.33×), 2 uploads in 48h from 2 channels, 1 breakout(s), heat 0.6× vs last snapshot
 
 ## 2. What weapons are gaining popularity?
-- **Draco**: 4 videos / 4 channels this week, 46K views, Steady (1.06×)
-- **OTS-9**: 1 videos / 1 channels this week, 5.7K views, Quiet (0.6×)
-- **OG-2**: 1 videos / 1 channels this week, 5.7K views, Quiet (0.6×)
-- **MP5**: 2 videos / 2 channels this week, 40K views, Quiet (0.6×)
-- **KSV**: 1 videos / 1 channels this week, 9.4K views, Rising (1.45×)
+- **ISO Nightshade**: 1 videos / 1 channels this week, 19K views, Rising (2.74×)
+- **M4A1**: 1 videos / 1 channels this week, 522 views, Rising (2.05×)
+- **PPSh**: 1 videos / 1 channels this week, 13K views, Rising (2.05×)
+- **REZI-12**: 1 videos / 1 channels this week, 27K views, Rising (1.83×)
+- **Draco**: 2 videos / 2 channels this week, 54K views, Quiet (0.6×)
 
 ## 3. Which creators are getting the most attention?
-- **Rivv+**: 2 uploads, 24K views this week, median 8.7× their norm, best 11.0×
-- **woodzzii**: 1 uploads, 16K views this week, median 7.2× their norm, best 7.2×
-- **Lion+**: 2 uploads, 47K views this week, median 5.2× their norm, best 6.2×
-- **كيمنك اون Gaming ON**: 1 uploads, 13K views this week, median 5.2× their norm, best 5.2×
-- **adrian**: 2 uploads, 16K views this week, median 4.3× their norm, best 7.0×
+- **Knofoe**: 1 uploads, 1.5K views this week, median 10.1× their norm, best 10.1×
+- **Lion+**: 2 uploads, 84K views this week, median 6.0× their norm, best 7.6×
+- **كيمنك اون Gaming ON**: 1 uploads, 14K views this week, median 4.4× their norm, best 4.4×
+- **Ryda**: 2 uploads, 24K views this week, median 4.2× their norm, best 5.9×
+- **PREY**: 1 uploads, 131K views this week, median 3.1× their norm, best 3.1×
 
 ## 4. What videos are unexpectedly blowing up?
-- [The *NEW* OWEN GUN is BACK on Rebirth Island 👑 (105 Kills)](https://www.youtube.com/watch?v=BvLBXwtTJIw) by Rivv+: 19K views in 6d = **11.01×** its channel's age-adjusted norm (2.2K typical)
-- [PROBE LOS TOP 3 MEJORES ARMAMENTOS ACTUALES EN WARZONE](https://www.youtube.com/watch?v=UwyhgwjMVkc) by woodzzii: 16K views in 7d = **7.17×** its channel's age-adjusted norm (2.7K typical)
-- [The Fastest Movement (POV) on WARZONE👑🔥](https://www.youtube.com/watch?v=xS6IZxtRsJ8) by weezy: 52K views in 15h = **7.09×** its channel's age-adjusted norm (50K typical) · low confidence
-- [#1 Ranked Player RETURNS! | @adriann](https://www.youtube.com/watch?v=T9btbwZE078) by adrian: 7.6K views in 15h = **7.01×** its channel's age-adjusted norm (7.3K typical)
-- [The OG 2 SHOT OTS-9 Meta is BACK on Rebirth Island 👑](https://www.youtube.com/watch?v=-TvjhRGpJ0w) by Rivv+: 5.7K views in 2d = **6.48×** its channel's age-adjusted norm (2.2K typical)
-- [41 Kills w/ MAX SPEED SMG Meta on Warzone 👑](https://www.youtube.com/watch?v=_WYPsNd74GA) by klaw: 78K views in 3d = **6.33×** its channel's age-adjusted norm (23K typical)
+- [The Fastest Movement (POV) on WARZONE👑🔥](https://www.youtube.com/watch?v=zkeZr6h8Gos) by weezy: 91K views in 15h = **12.35×** its channel's age-adjusted norm (50K typical) · low confidence
+- [The NEW NERF GUN Meta is BROKEN on MW4 Warzone 🥇](https://www.youtube.com/watch?v=HiErVqnUS_U) by Lion+: 47K views in 47h = **7.56×** its channel's age-adjusted norm (16K typical)
+- [41 Kills w/ MAX SPEED SMG Meta on Warzone 👑](https://www.youtube.com/watch?v=_WYPsNd74GA) by klaw: 107K views in 4d = **7.15×** its channel's age-adjusted norm (23K typical)
+- [*NEW* BEST GameSir Controller Settings for Warzone! (10 KD Player)](https://www.youtube.com/watch?v=t4DHP2UPbSE) by Ryda: 9.4K views in 21h = **5.93×** its channel's age-adjusted norm (8.2K typical)
+- [The NEW DRACO Meta Loadout is BROKEN on Rebirth Island 🥇](https://www.youtube.com/watch?v=f8BNiWfmjhM) by Lion+: 37K views in 3d = **4.48×** its channel's age-adjusted norm (16K typical)
+- [وارزون موبايل راجعة بقوة؟ المطور يفاجئنا بتصريحات عن Beta 2!🔥😎](https://www.youtube.com/watch?v=heL7XEF6ztE) by كيمنك اون Gaming ON: 14K views in 4d = **4.44×** its channel's age-adjusted norm (4.9K typical)
 
 ## 5. The three best videos to record today
-### #1 Ranked Resurgence game with your #1 ranked loadout
-Opportunity **79/100** · Upload today · competition Low · momentum Rising · data confidence Good
+### #1 Fast-movement Rebirth Island game: the techniques, then a full high-kill game using them
+Opportunity **88/100** · Upload today · competition Low · momentum Rising · data confidence Good
 
-6 long-form upload(s) on this in 7 days, 1 in the last 48h from 1 channel(s). Strongest: “#1 Ranked Player RETURNS! | @adriann” by adrian: 7.6K views in 15h, 7.0× that channel's age-adjusted norm. Momentum: rising (4.37×). 1 breakout(s) came from channels under 150K subs, so it isn't just big-creator reach.
+13 long-form upload(s) on this in 7 days, 2 in the last 48h from 1 channel(s). Strongest: “1.8 Sens = 𝑷𝑬𝑹𝑭𝑬𝑪𝑻 Tarantula 8K Movement on MW4 Warzone + GameSir Settings 👑” by PonoWZ: 41K views in 5d, 190.2× that channel's age-adjusted norm. Momentum: rising (2.74×). 2 breakout(s) came from channels under 150K subs, so it isn't just big-creator reach.
 
-Supporting videos: [#1 Ranked Player RETURNS! | @adriann](https://www.youtube.com/watch?v=T9btbwZE078) · [Das war Warzone Ranked auf Al-Mazrah.. 🥺](https://www.youtube.com/watch?v=2YrUuhBJQbU) · [WARZONE SBMM is CRANKED after the 2box nerf…](https://www.youtube.com/watch?v=1oqCaOo2Aec) · [MODERN WARFARE 5, LEAKS SAISON 2 & RANKED MODERN WARFARE 4 ! (LA DOSE #381)](https://www.youtube.com/watch?v=qDmixZDq3LU) · [The #1 BEST RANKED Movement on Rebirth Island 👑](https://www.youtube.com/watch?v=U6rCTH3Nq0s)
+Supporting videos: [1.8 Sens = 𝑷𝑬𝑹𝑭𝑬𝑪𝑻 Tarantula 8K Movement on MW4 Warzone + GameSir Settings 👑](https://www.youtube.com/watch?v=gWbhqywOY1A) · [The Fastest Movement (POV) on WARZONE👑🔥](https://www.youtube.com/watch?v=zkeZr6h8Gos) · [The Fastest Movement (POV) on WARZONE👑🔥](https://www.youtube.com/watch?v=xS6IZxtRsJ8) · [Slamming 2 Box Streamers with New Demon Movement](https://www.youtube.com/watch?v=zDAFMgBffB0) · [the #1 DRACO MOVEMENT CLASS to USE in WARZONE!](https://www.youtube.com/watch?v=OeigyDsVRxs)
 
-### #2 Fast-movement Rebirth Island game: the techniques, then a full high-kill game using them
-Opportunity **75/100** · Upload today · competition Medium · momentum Rising · data confidence Good
+### #2 What changed in Resurgence this season, tested in a real game
+Opportunity **80/100** · Upload today · competition Low · momentum Rising · data confidence Good
 
-15 long-form upload(s) on this in 7 days, 4 in the last 48h from 4 channel(s). Strongest: “1.8 Sens = 𝑷𝑬𝑹𝑭𝑬𝑪𝑻 Tarantula 8K Movement on MW4 Warzone + GameSir Settings 👑” by PonoWZ: 34K views in 4d, 172.9× that channel's age-adjusted norm. Momentum: rising (1.79×). 2 breakout(s) came from channels under 150K subs, so it isn't just big-creator reach.
+13 long-form upload(s) on this in 7 days, 1 in the last 48h from 1 channel(s). Strongest: “USE THIS LOADOUT IN WARZONE BEFORE ITS PATCHED *AIMBOT*” by Kenner: 10K views in 3d, 46.2× that channel's age-adjusted norm. Momentum: rising (2.67×). 1 breakout(s) came from channels under 150K subs, so it isn't just big-creator reach.
 
-Supporting videos: [1.8 Sens = 𝑷𝑬𝑹𝑭𝑬𝑪𝑻 Tarantula 8K Movement on MW4 Warzone + GameSir Settings 👑](https://www.youtube.com/watch?v=gWbhqywOY1A) · [The Fastest Movement (POV) on WARZONE👑🔥](https://www.youtube.com/watch?v=xS6IZxtRsJ8) · [Big MW4 Warzone Rebirth Island Resurgence Camo Grind Meta Weapons Movement Loadouts #marzzfrommarzz](https://www.youtube.com/watch?v=Cl42j7zLh2M) · [Slamming 2 Box Streamers with New Demon Movement](https://www.youtube.com/watch?v=zDAFMgBffB0) · [the #1 DRACO MOVEMENT CLASS to USE in WARZONE!](https://www.youtube.com/watch?v=OeigyDsVRxs)
+Supporting videos: [USE THIS LOADOUT IN WARZONE BEFORE ITS PATCHED *AIMBOT*](https://www.youtube.com/watch?v=yrIYPjiqe64) · [The NEW NERF GUN Meta is BROKEN on MW4 Warzone 🥇](https://www.youtube.com/watch?v=HiErVqnUS_U) · [the BEST *BROKEN* Settings in Warzone after the NEW UPDATE! (Warzone BEST Settings)](https://www.youtube.com/watch?v=kDDcMCpOwK8) · [I Tested the TOP 3 *BROKEN* META Loadouts in MW4 Warzone After the NEW UPDATE!](https://www.youtube.com/watch?v=UmZGBcRzoZc) · [NEW TOP 10 *META* LOADOUTS in MW4 after UPDATE ⛄ (MW4 Best Class) - Modern Warfare 4 Best Guns Build](https://www.youtube.com/watch?v=ak6RXsPR6nQ)
 
-### #3 High-kill Rebirth Island game with the Draco meta: show the build first, then the kills
-Opportunity **62/100** · Upload in 1–2 days · competition Medium · momentum Steady · data confidence Moderate
+### #3 Your exact controller settings (sens, deadzones, aim assist) plus a gameplay proof
+Opportunity **67/100** · Upload today · competition Low · momentum Rising · data confidence Good
 
-4 long-form upload(s) on this in 7 days, 3 in the last 48h from 3 channel(s). Strongest: “The NEW DRACO Meta Loadout is BROKEN on Rebirth Island 🥇” by Lion+: 26K views in 47h, 4.2× that channel's age-adjusted norm. Momentum: steady (1.06×). 2 breakout(s) came from channels under 150K subs, so it isn't just big-creator reach.
+8 long-form upload(s) on this in 7 days, 1 in the last 48h from 1 channel(s). Strongest: “1.8 Sens = 𝑷𝑬𝑹𝑭𝑬𝑪𝑻 Tarantula 8K Movement on MW4 Warzone + GameSir Settings 👑” by PonoWZ: 41K views in 5d, 190.2× that channel's age-adjusted norm. Momentum: rising (2.06×). 1 breakout(s) came from channels under 150K subs, so it isn't just big-creator reach.
 
-Supporting videos: [The NEW DRACO Meta Loadout is BROKEN on Rebirth Island 🥇](https://www.youtube.com/watch?v=f8BNiWfmjhM) · [The NEW MINI DRACO Meta is PERFECT on Rebirth Island 👑 (132 Kills)](https://www.youtube.com/watch?v=NMlSjsDWLGM) · [The NEW DRACO (KASTOV) Meta is INSANE on Rebirth Island | MW4 WARZONE](https://www.youtube.com/watch?v=MKA2zTYlHNc) · [the #1 DRACO MOVEMENT CLASS to USE in WARZONE!](https://www.youtube.com/watch?v=OeigyDsVRxs)
+Supporting videos: [1.8 Sens = 𝑷𝑬𝑹𝑭𝑬𝑪𝑻 Tarantula 8K Movement on MW4 Warzone + GameSir Settings 👑](https://www.youtube.com/watch?v=gWbhqywOY1A) · [*NEW* BEST GameSir Controller Settings for Warzone! (10 KD Player)](https://www.youtube.com/watch?v=t4DHP2UPbSE) · [the BEST *BROKEN* Settings in Warzone after the NEW UPDATE! (Warzone BEST Settings)](https://www.youtube.com/watch?v=kDDcMCpOwK8) · [UPDATE Your MW4 SETTINGS *IMMEDIATELY* After UPDATE! (Modern Warfare 4 Best Settings)](https://www.youtube.com/watch?v=vUS1KIDoV24) · [COMO GRUDAR SUA MIRA!!! - DOMINE O AIM ASSIST NO WARZONE](https://www.youtube.com/watch?v=Gr_-c-8ZOP4)
 
 ## 6. Title and thumbnail to use
-- Title: **The #1 RANKED Loadout for Rebirth Island Right Now 👑** (title score 79/100; replace XX with your real kill count)
-- Alternates: How I Climb RANKED on Rebirth Island (Full Loadout)
-- Thumbnail: Your ranked badge large on the left, the your main weapon on the right, "#1 RANKED" text.
+- Title: **This Draco Movement Makes You UNKILLABLE on Rebirth Island** (title score 91/100; replace XX with your real kill count)
+- Alternates: XX Kills w/ SPEED HACK Movement on Rebirth Island 👑 / The FASTEST Movement on Rebirth Island 👑
+- Thumbnail: Mid-slide action frame with motion blur, bright arrow tracing your path, 2-word text "TOO FAST".
 
 ## 7. What to avoid
 - Nothing is saturated right now.
