@@ -1,66 +1,66 @@
 # Resurgence AI: daily report
-Research completed: **Friday, January 1, 2027 at 12:49 PM** · 103 long-form videos from the last 7 days · 154 channels · 1260 API quota units
+Research completed: **Saturday, January 2, 2027 at 10:55 AM** · 107 long-form videos from the last 7 days · 150 channels · 1260 API quota units
 
 > Views, dates, titles and links are VERIFIED (YouTube Data API). Multiples, heat and momentum are CALCULATED from that data. Ideas, titles, thumbnails and scores are PREDICTIONS.
 
 ## 1. What's trending in Warzone Resurgence today?
-- **Sniper / one-shot**: Steady (0.93×), 3 uploads in 48h from 3 channels, 0 breakout(s), heat 1.53× vs last snapshot
-- **Settings & sensitivity**: Cooling (0.33×), 2 uploads in 48h from 2 channels, 2 breakout(s), heat 1.4× vs last snapshot
-- **Movement**: Cooling (0.79×), 3 uploads in 48h from 3 channels, 1 breakout(s), heat 0.53× vs last snapshot
-- **SMG meta**: Rising (1.4×), 4 uploads in 48h from 3 channels, 1 breakout(s), heat 1.05× vs last snapshot
-- **Season / update news**: Rising (4.28×), 1 uploads in 48h from 1 channels, 2 breakout(s), heat 1.76× vs last snapshot
+- **Sniper / one-shot**: Rising (2.65×), 3 uploads in 48h from 3 channels, 1 breakout(s), heat 0.8× vs last snapshot
+- **Movement**: Cooling (0.79×), 4 uploads in 48h from 4 channels, 4 breakout(s), heat 1.3× vs last snapshot
+- **Settings & sensitivity**: Quiet (0.6×), 0 uploads in 48h from 0 channels, 3 breakout(s), heat 0.85× vs last snapshot
+- **SMG meta**: Rising (1.42×), 6 uploads in 48h from 5 channels, 1 breakout(s), heat 1.11× vs last snapshot
+- **Season / update news**: Rising (4.45×), 1 uploads in 48h from 1 channels, 1 breakout(s), heat 0.93× vs last snapshot
 
 ## 2. What weapons are gaining popularity?
-- **Blixen**: 1 videos / 1 channels this week, 5.5K views, Rising (7×)
-- **H4**: 1 videos / 1 channels this week, 5.5K views, Rising (7×)
-- **VEL-46**: 1 videos / 1 channels this week, 20K views, Rising (3.28×)
-- **KAR98K**: 3 videos / 3 channels this week, 20K views, Rising (1.42×)
-- **Kastov-762**: 1 videos / 1 channels this week, 5.3K views, Quiet (0.6×)
+- **Mosin**: 2 videos / 2 channels this week, 28K views, Rising (5.36×)
+- **PPSh**: 3 videos / 3 channels this week, 39K views, Rising (1.53×)
+- **Blixen**: 1 videos / 1 channels this week, 6.7K views, Quiet (0.6×)
+- **H4**: 1 videos / 1 channels this week, 6.7K views, Quiet (0.6×)
+- **M4A1**: 1 videos / 1 channels this week, 896 views, Rising (1.76×)
 - Meta shift: **CSG-35 → PPSh** ([Goodbye CSG-35, Hello NEW PPSH Meta on Rebirth Island 👑](https://www.youtube.com/watch?v=uwkQl9zImBY))
 - Meta shift: **CSG-35 → VEL-46** ([Goodbye CSG-35, Hello VEL 46 META in MW4 WARZONE!](https://www.youtube.com/watch?v=9UEe61FHOUI))
 - Meta shift: **Axion → *NEW* BROKEN AR** ([Goodbye Axion, Hello *NEW* BROKEN AR in Warzone! (Best Han 86 Meta Loadout)](https://www.youtube.com/watch?v=NRZhH9dUUKw))
 
 ## 3. Which creators are getting the most attention?
-- **Lor1n**: 1 uploads, 14K views this week, median 11.4× their norm, best 11.4×
-- **ray**: 1 uploads, 13K views this week, median 8.0× their norm, best 8.0×
-- **exely**: 1 uploads, 3.6K views this week, median 8.8× their norm, best 8.8×
-- **Rivv**: 2 uploads, 19K views this week, median 5.3× their norm, best 8.7×
-- **Hero**: 1 uploads, 34K views this week, median 3.9× their norm, best 3.9×
+- **Lor1n**: 1 uploads, 16K views this week, median 11.2× their norm, best 11.2×
+- **Wittytut**: 3 uploads, 23K views this week, median 8.6× their norm, best 28.6×
+- **ray**: 1 uploads, 16K views this week, median 8.6× their norm, best 8.6×
+- **Rivv**: 1 uploads, 16K views this week, median 8.3× their norm, best 8.3×
+- **Guts**: 1 uploads, 16K views this week, median 5.6× their norm, best 5.6×
 
 ## 4. What videos are unexpectedly blowing up?
-- [ESSA ARMA ESTÁ DESTRUINDO O AIM ASSIST NO WARZONE](https://www.youtube.com/watch?v=UZtXYI8fH1A) by Lor1n: 14K views in 3d = **11.41×** its channel's age-adjusted norm (2.3K typical) · low confidence
-- [The NEW Warzone 2027 is HERE and it's PERFECT 🥇](https://www.youtube.com/watch?v=rknpttfFTxY) by Lion+: 36K views in 23h = **10.68×** its channel's age-adjusted norm (16K typical)
-- [#1 Rebirth Player 2x World Record Holder](https://www.youtube.com/watch?v=QV6DYi3llKw) by exely: 3.6K views in 3h = **8.83×** its channel's age-adjusted norm (8.0K typical) · low confidence
-- [2700 Kills In 12 Hours Solo Vs Squads Wins 👑 (Warzone Rebirth Island | PS5 Controller Gameplay)](https://www.youtube.com/watch?v=vYHG5zQa4uA) by Rivv: 14K views in 3d = **8.67×** its channel's age-adjusted norm (3.2K typical)
-- [Tryhard YY Movement In Mainframe + Settings](https://www.youtube.com/watch?v=XjsHm46n3So) by ray: 13K views in 5d = **8.01×** its channel's age-adjusted norm (2.3K typical) · low confidence
-- [The *NEW* RPK Meta is INSANE on MW4 Warzone 👑](https://www.youtube.com/watch?v=hW2YHfKKook) by Saint: 60K views in 2d = **5.08×** its channel's age-adjusted norm (30K typical)
+- [Mosin-Nagant Precision Challenge on Zodiac Day 56 🎉 #Warzone #Resurgence](https://www.youtube.com/watch?v=6YN0tE-L3_Y) by Wittytut: 7.2K views in 16h = **28.58×** its channel's age-adjusted norm (1.6K typical)
+- [ESSA ARMA ESTÁ DESTRUINDO O AIM ASSIST NO WARZONE](https://www.youtube.com/watch?v=UZtXYI8fH1A) by Lor1n: 16K views in 4d = **11.18×** its channel's age-adjusted norm (2.3K typical) · low confidence
+- [The NEW Warzone 2027 is HERE and it's PERFECT 🥇](https://www.youtube.com/watch?v=rknpttfFTxY) by Lion+: 63K views in 45h = **10.51×** its channel's age-adjusted norm (16K typical)
+- [ISO Nightshade Close-Range Test on Zodiac Day 52 🔥 #Warzone #Resurgence](https://www.youtube.com/watch?v=gUY2XEvW_Jw) by Wittytut: 10K views in 5d = **8.63×** its channel's age-adjusted norm (1.6K typical)
+- [Tryhard YY Movement In Mainframe + Settings](https://www.youtube.com/watch?v=XjsHm46n3So) by ray: 16K views in 6d = **8.61×** its channel's age-adjusted norm (2.3K typical)
+- [2700 Kills In 12 Hours Solo Vs Squads Wins 👑 (Warzone Rebirth Island | PS5 Controller Gameplay)](https://www.youtube.com/watch?v=vYHG5zQa4uA) by Rivv: 16K views in 4d = **8.32×** its channel's age-adjusted norm (3.2K typical)
 
 ## 5. The three best videos to record today
-### #1 Your exact controller settings (sens, deadzones, aim assist) plus a gameplay proof
-Opportunity **66/100** · Wait & watch · competition Low · momentum Cooling · data confidence Good
+### #1 High-kill Rebirth Island game with the Mosin meta: show the build first, then the kills
+Opportunity **74/100** · Upload today · competition Low · momentum Rising · data confidence Low
 
-10 long-form upload(s) on this in 7 days, 2 in the last 48h from 2 channel(s). Strongest: “PS5 Handcam 👑 + BEST Controller Settings for Warzone” by mobean: 11K views in 4d, 33.9× that channel's age-adjusted norm. Momentum: cooling (0.33×). 2 breakout(s) came from channels under 150K subs, so it isn't just big-creator reach.
+2 long-form upload(s) on this in 7 days, 1 in the last 48h from 1 channel(s). Strongest: “Mosin-Nagant Precision Challenge on Zodiac Day 56 🎉 #Warzone #Resurgence” by Wittytut: 7.2K views in 16h, 28.6× that channel's age-adjusted norm. Momentum: rising (5.36×). 1 breakout(s) came from channels under 150K subs, so it isn't just big-creator reach.
 
-Supporting videos: [PS5 Handcam 👑 + BEST Controller Settings for Warzone](https://www.youtube.com/watch?v=CkRYJb0aOtM) · [ESSA ARMA ESTÁ DESTRUINDO O AIM ASSIST NO WARZONE](https://www.youtube.com/watch?v=UZtXYI8fH1A) · [Console Movement 👑 + Best PS5 Settings for Warzone](https://www.youtube.com/watch?v=vSpEUBouPfQ) · [Tryhard YY Movement In Mainframe + Settings](https://www.youtube.com/watch?v=XjsHm46n3So) · [CHANGE Your MW4 SETTINGS *IMMEDIATELY* After NEW UPDATE (Modern Warfare 4 Best Settings PS5/XBOX/PC)](https://www.youtube.com/watch?v=yj30raPuR-k)
+Supporting videos: [Mosin-Nagant Precision Challenge on Zodiac Day 56 🎉 #Warzone #Resurgence](https://www.youtube.com/watch?v=6YN0tE-L3_Y) · [this MOSIN NAGANT is the BEST SNIPER META in Warzone! (Best Warzone Meta Loadout)](https://www.youtube.com/watch?v=deGQfG1JZo4)
 
-### #2 What changed in Resurgence this season, tested in a real game
-Opportunity **62/100** · Upload in 1–2 days · competition Low · momentum Rising · data confidence Good
+### #2 One-shot sniper (Mosin) Rebirth Island game with the loadout explained
+Opportunity **70/100** · Upload today · competition Low · momentum Rising · data confidence Low
 
-8 long-form upload(s) on this in 7 days, 1 in the last 48h from 1 channel(s). Strongest: “The NEW Warzone 2027 is HERE and it's PERFECT 🥇” by Lion+: 36K views in 23h, 10.7× that channel's age-adjusted norm. Momentum: rising (4.28×). 1 breakout(s) came from channels under 150K subs, so it isn't just big-creator reach.
+2 long-form upload(s) on this in 7 days, 1 in the last 48h from 1 channel(s). Strongest: “Mosin-Nagant Precision Challenge on Zodiac Day 56 🎉 #Warzone #Resurgence” by Wittytut: 7.2K views in 16h, 28.6× that channel's age-adjusted norm. Momentum: rising (5.36×). 1 breakout(s) came from channels under 150K subs, so it isn't just big-creator reach.
 
-Supporting videos: [The NEW Warzone 2027 is HERE and it's PERFECT 🥇](https://www.youtube.com/watch?v=rknpttfFTxY) · [NEW TOP 10 *META* LOADOUTS in MW4 after UPDATE 🎄 (MW4 Best Class) - Modern Warfare 4 Best Guns Build](https://www.youtube.com/watch?v=rmPYxLU22uM) · [MODERN WARFARE 4: NEW TOP 5 FASTEST TTK META LOADOUTS After UPDATE! (MW4 Best Class Setups) MW4 Meta](https://www.youtube.com/watch?v=CaOxZF6DlRs) · [CHANGE Your MW4 SETTINGS *IMMEDIATELY* After NEW UPDATE (Modern Warfare 4 Best Settings PS5/XBOX/PC)](https://www.youtube.com/watch?v=yj30raPuR-k) · [WARZONE: New TOP 5 BEST TTK META LOADOUTS After Update! (WARZONE Fastest TTK Weapons)](https://www.youtube.com/watch?v=Emy2PTTgo_M)
+Supporting videos: [Mosin-Nagant Precision Challenge on Zodiac Day 56 🎉 #Warzone #Resurgence](https://www.youtube.com/watch?v=6YN0tE-L3_Y) · [this MOSIN NAGANT is the BEST SNIPER META in Warzone! (Best Warzone Meta Loadout)](https://www.youtube.com/watch?v=deGQfG1JZo4)
 
-### #3 High-kill Rebirth Island game with the KAR98K meta: show the build first, then the kills
-Opportunity **55/100** · Upload in 1–2 days · competition Low · momentum Rising · data confidence Moderate
+### #3 Your exact controller settings (sens, deadzones, aim assist) plus a gameplay proof
+Opportunity **68/100** · Wait & watch · competition Low · momentum Quiet · data confidence Good
 
-3 long-form upload(s) on this in 7 days, 1 in the last 48h from 1 channel(s). Strongest: “The *NEW* KAR98K Movement Meta on MW4 Warzone 👑” by Saint: 13K views in 24h, 2.0× that channel's age-adjusted norm. Momentum: rising (1.42×).
+8 long-form upload(s) on this in 7 days, 0 in the last 48h from 0 channel(s). Strongest: “PS5 Handcam 👑 + BEST Controller Settings for Warzone” by mobean: 12K views in 5d, 30.8× that channel's age-adjusted norm. Momentum: quiet (0.6×). 3 breakout(s) came from channels under 150K subs, so it isn't just big-creator reach.
 
-Supporting videos: [The *NEW* KAR98K Movement Meta on MW4 Warzone 👑](https://www.youtube.com/watch?v=3NnaEbP6wUE) · [The ONE SHOT Kar98 + Meta SMG on Rebirth Island 👑](https://www.youtube.com/watch?v=ayFHAv5gQ1E) · [KAR98 Is STILL a HEADSHOT MACHINE! Solo Resurgence WIN in Warzone!](https://www.youtube.com/watch?v=XajftRkcG28)
+Supporting videos: [PS5 Handcam 👑 + BEST Controller Settings for Warzone](https://www.youtube.com/watch?v=CkRYJb0aOtM) · [ESSA ARMA ESTÁ DESTRUINDO O AIM ASSIST NO WARZONE](https://www.youtube.com/watch?v=UZtXYI8fH1A) · [Console Movement 👑 + Best PS5 Settings for Warzone](https://www.youtube.com/watch?v=vSpEUBouPfQ) · [Tryhard YY Movement In Mainframe + Settings](https://www.youtube.com/watch?v=XjsHm46n3So) · [1600dpi = FASTEST Mouse & Keyboard Movement on Warzone + S-Tier Settings 💗](https://www.youtube.com/watch?v=nKDrcEmzCPA)
 
 ## 6. Title and thumbnail to use
-- Title: **XX Kills on Rebirth Island 👑 + FULL Settings** (title score 76/100; replace XX with your real kill count)
-- Alternates: Low Sens = AIMBOT on Rebirth Island 👑 / My NEW Controller Settings for Resurgence
-- Thumbnail: Controller close-up with your real sensitivity numbers overlaid, "LOW SENS = AIMBOT".
+- Title: **The NEW #1 Mosin Meta on Rebirth Island** (title score 100/100; replace XX with your real kill count)
+- Alternates: XX Kills w/ the Mosin Meta on Rebirth Island 👑 / This Mosin Is Actually BROKEN on Rebirth Island
+- Thumbnail: The Mosin large and angled across a dark Rebirth backdrop, big yellow "XX KILLS" with black stroke, crown icon top corner.
 
 ## 7. What to avoid
 - **CSG-35**: being replaced: “Goodbye CSG-35” titles this week
